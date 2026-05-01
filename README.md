@@ -110,9 +110,3 @@ GET http://localhost:8060/department/with-employees
 
 ---
 
-
-
-## ⭐ If you found this useful
-
-Give it a ⭐ on GitHub and share!
-
