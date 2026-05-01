@@ -110,27 +110,7 @@ GET http://localhost:8060/department/with-employees
 
 ---
 
-## ⚠️ Note
 
-* Currently uses **in-memory data storage**
-* Can be extended with MySQL/PostgreSQL for production use
-
----
-
-## 📈 Future Enhancements
-
-* Add Database (JPA + MySQL)
-* Implement Spring Security (JWT Authentication)
-* Dockerize all services
-* Deploy using Kubernetes
-
----
-
-## 👨‍💻 Author
-
-**Deepanjal Uppal**
-
----
 
 ## ⭐ If you found this useful
 
